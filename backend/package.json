@@ -1,0 +1,28 @@
+{
+  "name": "student-management-backend",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloud-ready MySQL backend for the Student Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/config/seedCli.js",
+    "check": "node --check src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "license": "ISC"
+}
